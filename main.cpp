@@ -33,18 +33,32 @@ void digit_sum() {
     (void)total;
 }
 
+void alternate_sum() {
+    int acc = 0;
+    for (int i = 1; i <= 12; ++i) {
+        if (i % 2 == 0) acc += i; else acc -= i;
+    }
+    (void)acc;
+}
+
+void product_range() {
+    int acc = 1;
+    for (int i = 1; i <= 5; ++i) acc *= i;
+    (void)acc;
+}
+
 extern "C" int swift_willow();
-extern "C" void swift_grove();
-extern "C" void clever_spruce();
-extern "C" void misty_haven();
+extern "C" void misty_delta();
+extern "C" void cedar_thorn();
 
 int main() {
     is_palindrome();
     shift_left();
     binomial_small();
     digit_sum();
-    swift_grove();
-    clever_spruce();
-    misty_haven();
+    alternate_sum();
+    product_range();
+    misty_delta();
+    cedar_thorn();
     return swift_willow();
 }
